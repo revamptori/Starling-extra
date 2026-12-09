@@ -1,0 +1,9 @@
+[package]
+name = "starling-graphics-compat"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Conservative GL4ES/GLES capability validation and fallback policy"
+
+[lib]
+path = "src/lib.rs"

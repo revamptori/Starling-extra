@@ -1,5 +1,8 @@
-# reverse-engineering working artifacts (large; regenerable from original/client.jar.zip)
-# analysis/src/ (complete decompiled Java) IS tracked — repo is private; user requested it.
+# User-supplied proprietary Minecraft client artifact and extracted contents
+/original/
+
+# Reverse-engineering working artifacts (large; regenerable from original/client.jar.zip)
+# analysis/src is intentionally tracked in the base repository; ignore transient outputs only.
 analysis/extract/
 analysis/logs/
 analysis/tools/node_modules/
