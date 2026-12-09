@@ -1,2 +1,19 @@
 # User-supplied proprietary Minecraft client artifact and extracted contents
 /original/
+
+# Reverse-engineering working artifacts (large; regenerable from original/client.jar.zip)
+# analysis/src is intentionally tracked in the base repository; ignore transient outputs only.
+analysis/extract/
+analysis/logs/
+analysis/tools/node_modules/
+analysis/tools/mcdata/
+analysis/tools/chunks/
+analysis/tools/shard_*
+analysis/tools/rest_*
+analysis/tools/*.tgz
+analysis/tools/*.log
+analysis/venv/
+analysis/cfr-master/
+analysis/*.tar.gz
+analysis/*.class
+__pycache__/
